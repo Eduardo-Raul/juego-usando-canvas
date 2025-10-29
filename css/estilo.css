@@ -1,0 +1,43 @@
+:root {
+    --size: 800px;
+    --bg-init: #051025;
+    --bg-end: #072037;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--bg-init) 0%, var(--bg-end) 100%);
+}
+
+.container {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+canvas {
+    border: 2px solid #222;
+    background: #ffffff;
+    display: block;
+}
+
+#startBtn {
+    padding: 8px 14px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#info {
+    color: #ffffff;
+}
+
+h1{
+    color: #ffffff;
+}
